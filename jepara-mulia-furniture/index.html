@@ -113,6 +113,20 @@ footer{background:var(--espresso2);color:var(--ivory);padding:34px clamp(16px,5v
 footer .note{opacity:.72;max-width:66ch;line-height:1.7}
 .reveal{opacity:0;transform:translateY(46px)}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}#hero .scrollhint:after{animation:none}}
+
+/* hero text-stack fix 2026-12-24: label/header/tagline/scroll tidak bertumpuk */
+#hero .phlabel{width:max-content;top:58px;right:auto;left:50%;transform:translateX(-50%);max-width:min(94vw,560px);text-align:center;font-size:9px;letter-spacing:.12em;line-height:1.55;padding:5px 12px;white-space:normal}
+#hero .kicker,#hero .est{top:112px}
+#hero .trust{bottom:90px}
+#hero .scrollhint{bottom:12px}
+@media(max-width:640px){
+#hero .kicker,#hero .est{top:116px;width:max-content;max-width:96vw}
+#hero .kicker .tag,#hero .est .tag{font-size:9.5px;letter-spacing:.15em;padding:5px 10px;white-space:normal;text-align:center;line-height:1.5}
+#hero .sub{width:max-content;max-width:94vw;white-space:normal;line-height:1.7;letter-spacing:.3em;font-size:10.5px}
+#pc1,#pc2{top:21svh}
+#pc3,#pc4{bottom:16svh}
+#hero .trust{width:max-content;bottom:88px;font-size:15px;max-width:94vw;white-space:normal;text-align:center;line-height:1.35}
+}
 </style>
 </head>
 <body>
